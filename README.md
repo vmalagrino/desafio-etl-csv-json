@@ -2,19 +2,19 @@
 
 Este projeto demonstra um pipeline ETL simples utilizando Python.
 
+Projeto desenvolvido como parte de um desafio de aprendizado em Ciência de Dados.
+
 ## Etapas do ETL
 
 - **Extração:** leitura de dados a partir de um arquivo CSV
 - **Transformação:** criação de mensagens personalizadas para cada usuário
 - **Carregamento:** salvamento dos dados processados em formato JSON
 
-## Tecnologias utilizadas
+## Tecnologias utilizadas 
 
 - Python
 - CSV
 - JSON
-
-Projeto desenvolvido como parte de um desafio de aprendizado em Ciência de Dados.
 
 ## Aprendizados
 
